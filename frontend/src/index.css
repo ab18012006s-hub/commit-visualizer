@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+
+body {
+  background-color: #12131A;
+  background-image:
+    radial-gradient(circle at 15% 10%, rgba(76,187,108,0.06), transparent 40%),
+    radial-gradient(circle at 85% 0%, rgba(157,124,216,0.06), transparent 40%);
+  color: #EDEDED;
+}
+
+::selection { background: #4CBB6C; color: #12131A; }
+
+.terminal-dots span {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  margin-right: 6px;
+}
+
+@keyframes blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+.cursor-blink { animation: blink 1s step-start infinite; }
